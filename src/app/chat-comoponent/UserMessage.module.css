@@ -1,0 +1,15 @@
+.container {
+  display: flex;
+  justify-content: flex-end;
+  margin: 8px 0;
+}
+
+.bubble {
+  background-color: #0084ff;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 16px;
+  max-width: 60%;
+  font-size: 14px;
+  line-height: 1.4;
+}

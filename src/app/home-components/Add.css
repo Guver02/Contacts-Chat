@@ -1,0 +1,25 @@
+@import '../styles/variables.css';
+
+.add-container{
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+
+    width: 55px;
+    height: 55px;
+
+    background-color: var(--color-primary-hig);
+    color: var(--color-text-button);
+
+    position: absolute;
+    bottom: 70px;
+    right: 70px;
+    z-index: 70;
+    transition: background-color 0.4s ease;
+}
+.add-container:hover{
+    background-color: var(--color-primary-hoover);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+}

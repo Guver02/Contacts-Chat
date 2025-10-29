@@ -1,0 +1,54 @@
+.create-contact-container {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    background-color: #fff;
+    padding: 16px;
+    border-radius: 4px;
+  }
+  
+  .create-contact-container label {
+    font-weight: bold;
+    font-size: 16px;
+    width: 100%;
+    align-items: start;
+  }
+  
+  .create-contact-container input[type="text"],
+  .create-contact-container input[type="tel"] {
+    all: unset;
+    padding: 8px;
+    border: none;
+    background-color: #e9e9e9;
+    font-size: 16px;
+    outline: none;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .create-contact-container button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  
+  .create-contact-container button[type="submit"] {
+    background-color: var(--color-primary-hig);
+    color: var(--color-text-button);
+  }
+  
+  .create-contact-container button[type="submit"]:hover {
+    background-color: var(--color-primary-hoover);
+  }
+  
+  .create-contact-container button:not([type="submit"]) {
+    background-color: #ccc;
+    color: #333;
+  }
+  
+  .create-contact-container button:not([type="submit"]):hover {
+    background-color: #bbb;
+  }
+  

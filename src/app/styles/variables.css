@@ -1,0 +1,24 @@
+:root{
+    --color-primary-hig: rgb(0, 158, 132);
+    --color-primary-med: rgba(29, 172, 149, 0.4);
+
+    --color-primary-hoover: rgba(29, 172, 149, 0.8);
+    --color-text-button: #fff;
+
+    --color-secondary-hig: rgb(181, 218, 255);
+    --color-secondary-med: rgba(181, 218, 255, 0.6);
+
+    --color-background-hig: rgb(255, 255, 255);
+    --color-background-med: rgb(240, 244, 248);
+    --color-background-low: rgb(239, 243, 246);
+
+    --color-text-hig: rgb(0, 0, 0);
+    --color-text-med: rgb(132, 134, 149);
+
+    --color-gray: rgba(211, 211, 211, 0.4);
+    --color-gray-hoover: rgba(211, 211, 211, 1);
+
+
+    --color-border: rgb(211, 211, 211);
+    
+}
